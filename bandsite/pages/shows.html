@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bandsite - Shows</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../styles/shows.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav__links">
+        <h1 class="header__logo"><a href="../index.html">Bandsite</a></h1>
+        <ul id="navLinks">
+          <li>
+            <a href="../index.html" style="font-weight: 500">Biography</a>
+          </li>
+          <li><a href="./shows.html">Shows</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="hero">
+      <h3 class="hero__heading">Beautiful Beast Album</h3>
+      <div class="hero__text">Queen of Yellow x For The Stings</div>
+      <iframe
+        
+        
+        
+        allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/555584253&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+      ></iframe>
+    </section>
+    <main>
+      <div class="shows">
+        <h1>Shows</h1>
+        <div class="shows__list"></div>
+        <div class="shows__show-tab">
+          <table>
+            <tr>
+              <th>DATE</th>
+              <th>VENUE</th>
+              <th>LOCATION</th>
+              <th></th>
+            </tr>
+          </table>
+          <table class="table__info"></table>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer__heading">
+        <h1>Get in Touch</h1>
+        <ul>
+          <li>
+            <a href="https://www.instagram.com/band_site/">
+              <img src="../assets/icons/SVG/Icon-instagram.svg" alt="svg"/>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com"
+              ><img src="../assets/icons/SVG/Icon-facebook.svg" alt="svg"
+            /></a>
+          </li>
+          <li>
+            <a href="https://twitter.com/band__site"
+              ><img src="../assets//icons/SVG/Icon-twitter.svg" alt="svg"
+            /></a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__contacts">
+        <div class="contact">
+          <p>Cam Adams</p>
+          <p>The Bees Knees Management</p>
+          <p>503 Broadway Penthouse,</p>
+          <p>New York, NY 10012, USA</p>
+
+          <a href="mailto:info@thebeesknees.com">info@thebeesknees.com</a>
+        </div>
+        <div class="contact">
+          <p>Pearl Gregg</p>
+          <p>Limitless Artist Group</p>
+          <p>Booking Agent for</p>
+
+          <p>USA / South America / Japan</p>
+
+          <a href="mailto:pearl.gregg@limitlessag.com"
+            >pearl.gregg@limitlessag.com</a
+          >
+        </div>
+        <div class="contact">
+          <p>Carson Whyte</p>
+          <p>ARCH Entertainment</p>
+          <p>Booking Agent for</p>
+
+          <p>UK / EU / AU</p>
+
+          <a href="mailto:cwhyte@archentertainment.com"
+            >cwhyte@archentertainment.com</a
+          >
+        </div>
+      </div>
+      <h1 class="footer__h1">Bandsite</h1>
+      <p class="copyright">
+        Copyright The Bees Knees &copy; 2021 All Rights Reserved
+      </p>
+    </footer>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.27.2/axios.min.js"></script>
+    <script src="../scripts/build-shows-page.js"></script>
+  </body>
+</html>
